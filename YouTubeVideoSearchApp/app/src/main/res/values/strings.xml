@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">YouTubeVideoSearchApp</string>
+    <string-array name="sort_options">
+        <item>Relevance</item>
+        <item>View Count</item>
+        <item>Rating</item>
+        <item>Date</item>
+    </string-array>
+</resources>
